@@ -1,1 +1,1 @@
-# kdt-action-test-1027
+# github-actions-setting
